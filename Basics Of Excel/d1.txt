@@ -1,0 +1,26 @@
+OrderID	OrderDate	Region	Rep	Item	Units	UnitCost	Total	Validation	
+1	01-06-2023	East	Jones	Pencil	95	1.99	189.05	yes it is greater than 50	#NAME?
+2	1/23/2023	Central	Kivell	Binder	50	19.99	999.5	nope it's not greater than 50	
+3	02-09-2023	Central	Jardine	Pencil	36	4.99	179.64	nope it's not greater than 50	
+4	2/26/2023	Central	Gill	Pen	27	19.99	539.73	nope it's not greater than 50	
+5	3/15/2023	West	Sorvino	Pencil	56	2.99	167.44	yes it is greater than 50	
+6	04-01-2023	East	Jones	Binder	60	4.99	299.4	yes it is greater than 50	
+7	4/18/2023	Central	Andrews	Pencil	75	1.99	149.25	yes it is greater than 50	
+8	05-05-2023	Central	Jardine	Pencil	90	4.99	449.1	yes it is greater than 50	
+9	5/22/2023	West	Thompson	Pencil	32	1.99	63.68	nope it's not greater than 50	
+10	06-08-2023	East	Jones	Binder	60	8.99	539.4	yes it is greater than 50	
+11	6/25/2023	Central	Morgan	Pencil	90	4.99	449.1	yes it is greater than 50	
+12	07-12-2023	East	Howard	Binder	29	1.99	57.71	nope it's not greater than 50	
+13	7/29/2023	East	Parent	Binder	81	19.99	1619.19	yes it is greater than 50	
+14	8/15/2023	East	Jones	Pencil	35	4.99	174.65	nope it's not greater than 50	
+15	09-01-2023	Central	Gill	Pencil	56	2.99	167.44	yes it is greater than 50	
+16	9/18/2023	Central	Smith	Desk	2	125	250	nope it's not greater than 50	
+17	10-05-2023	East	Jones	Pen Set	16	15.99	255.84	nope it's not greater than 50	
+18	10/22/2023	Central	Gill	Binder	28	8.99	251.72	nope it's not greater than 50	
+19	11-08-2023	East	Parent	Pencil	55	1.99	109.45	yes it is greater than 50	
+20	11/25/2023	Central	Smith	Pen	67	12.49	836.83	yes it is greater than 50	
+21	12-12-2023	Central	Jardine	Pen Set	14	15.99	223.86	nope it's not greater than 50	
+22	12/29/2023	East	Jones	Binder	11	4.99	54.89	nope it's not greater than 50	
+23	1/15/2024	Central	Andrews	Pencil	64	1.99	127.36	yes it is greater than 50	
+24	02-01-2024	Central	Gill	Pencil	15	19.99	299.85	nope it's not greater than 50	
+25	2/18/2024	Central	Smith	Binder	73	4.99	364.27	yes it is greater than 50	
